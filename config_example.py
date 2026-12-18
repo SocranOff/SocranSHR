@@ -1,0 +1,5 @@
+BOT_TOKEN = "YOUR_BOT_TOKEN"
+API_URL = "http://127.0.0.1:8000"
+PUBLIC_URL = "http://localhost:8000"
+API_KEY = "YOUR_SECRET_API_KEY"
+DATABASE_PATH = "socran.db"
